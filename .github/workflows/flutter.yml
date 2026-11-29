@@ -84,6 +84,14 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      # Gradle 9 / AGP 9 run on JDK 21 (the app still targets Java 17).
+      # Without this step the image default JDK (17) is used.
+      - name: Setup Java
+        uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: 21
+
       - name: Setup Flutter
         uses: subosito/flutter-action@v2
         with:
