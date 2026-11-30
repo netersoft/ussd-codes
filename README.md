@@ -84,7 +84,7 @@ dart run tool/build_catalog.dart   # validates and builds assets/catalog/catalog
 Once the change is merged, publish it so installed apps receive it. The command below regenerates the public site in a [netersoft.github.io](https://github.com/netersoft/netersoft.github.io) checkout: `ussd-codes/catalog.json`, plus one page per country and operator and a sitemap. Then open a PR there:
 
 ```bash
-dart run tool/build_site.dart ~/Dev/Projects/Web/netersoft.github.io
+dart run tool/build_site.dart ../netersoft.github.io
 ```
 
 The site (https://netersoft.github.io/ussd-codes/) lists the codes for search engines and links to the Play Store. Its pages are built by `lib/core/catalog/site.dart`, in French except Nigeria (English).
@@ -133,7 +133,7 @@ Generated files (`*.g.dart`, `*.config.dart`) are excluded from git. To rebuild 
 The privacy policy ships in the app (`assets/docs/<locale>/privacy_policy.html`, one per app language, opened from Settings). The store listings link to the public copy at https://netersoft.github.io/ussd-codes/privacy/ (English: `/en/`), served by GitHub Pages from the public `netersoft/netersoft.github.io` repository, next to the catalog. After editing the policy, regenerate the pages and push that repository:
 
 ```bash
-python3 tool/build_privacy_pages.py ~/Dev/Projects/Web/netersoft.github.io
+python3 tool/build_privacy_pages.py ../netersoft.github.io
 ```
 
 ## Quality
