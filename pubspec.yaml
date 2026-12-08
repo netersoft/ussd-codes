@@ -42,7 +42,7 @@ dependencies:
   hive_ce_flutter: ^2.6.0
   device_info_plus: ^13.2.0
   permission_handler: ^13.0.2
-  slang: ^4.18.0
+  slang: ^4.19.3
   slang_flutter: ^4.18.0
   injectable: ^3.0.0
   marionette_flutter: ^0.7.0
@@ -54,7 +54,7 @@ dev_dependencies:
     sdk: flutter
 
   mocktail: ^1.0.5
-  build_runner: ^2.15.0 # dart run build_runner build --delete-conflicting-outputs
+  build_runner: ^2.16.2 # dart run build_runner build --delete-conflicting-outputs
   flutter_lints: ^6.0.0
   icons_launcher: ^3.1.0 # dart run icons_launcher:create
   rename_app: ^1.6.7 # dart run rename_app:main all="My App Name"
@@ -62,7 +62,7 @@ dev_dependencies:
   riverpod_lint: ^3.1.4
   hive_ce_generator: ^1.12.0
   injectable_generator: ^3.0.2
-  go_router_builder: ^4.5.3
+  go_router_builder: ^4.5.4
   change_app_package_name: ^1.5.0 # dart run change_app_package_name:main com.new.package.name
   marionette_mcp: ^0.7.0
 
