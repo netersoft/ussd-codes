@@ -20,7 +20,7 @@ dependencies:
 
   path: ^1.9.1
   intl: ^0.20.2
-  http: ^1.6.0
+  http: ^1.7.0
   get_it: ^9.2.1
   logger: ^2.7.0
   share_plus: ^13.2.0
@@ -34,21 +34,21 @@ dependencies:
   go_router: ^18.1.2
   path_provider: ^2.1.6
   settings_ui: ^4.0.2
-  flutter_svg: ^2.5.1
+  flutter_svg: ^2.6.0
   flutter_riverpod: ^3.5.0
   riverpod_annotation: ^4.0.3
   flutter_keyboard_visibility: ^7.0.1
-  hive_ce: ^2.24.0
-  hive_ce_flutter: ^2.6.0
+  hive_ce: ^2.25.0
+  hive_ce_flutter: ^2.6.2
   device_info_plus: ^13.2.0
-  permission_handler: ^13.0.2
+  permission_handler: ^13.1.1
   slang: ^4.19.3
   slang_flutter: ^4.18.0
   injectable: ^3.0.0
-  marionette_flutter: ^0.7.0
-  flutter_widget_from_html_core: ^0.17.4
+  marionette_flutter: ^1.0.0
+  flutter_widget_from_html_core: ^0.18.0
   material_ui: ^1.11.1
-  cupertino_ui: ^1.1.7
+  cupertino_ui: ^1.1.8
 dev_dependencies:
   flutter_test:
     sdk: flutter
@@ -61,10 +61,10 @@ dev_dependencies:
   riverpod_generator: ^4.0.4
   riverpod_lint: ^3.1.4
   hive_ce_generator: ^1.12.0
-  injectable_generator: ^3.0.2
+  injectable_generator: ^3.1.4
   go_router_builder: ^4.5.4
   change_app_package_name: ^1.5.0 # dart run change_app_package_name:main com.new.package.name
-  marionette_mcp: ^0.7.0
+  marionette_mcp: ^1.0.0
 
 ####################################################################################################
 
